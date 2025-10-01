@@ -7,8 +7,6 @@
 */
 #include <stdio.h>
 #include <unistd.h>
-void my_putchar(char c);
-
 int my_getnrb(char const *str)
 {
     return 0;
