@@ -8,21 +8,26 @@
 #include <stdio.h>
 #include <unistd.h>
 
-int my_strlen(char const *str)
-{
-    int i = 0;
-
-    for (i = 0; str[i] != '\0'; i++) {
-    }
-    return i;
-}
+int my_strlen(char const *str);
 
 char *my_strcat(char *dest, char const *src)
 {
     int len = my_strlen(dest);
+    int j = 0;
 
-    for (int i = my_strlen(dest); src[i - my_strlen(src)] != '\0'; i++) {
-        dest[i] = src[i - my_strlen(src)];
+    for (int i = my_strlen(dest); j != my_strlen(src); i++) {
+        dest[i] = src[j];
+        j++;
     }
     return dest;
+}
+
+int main(void)
+{
+    char *src = "toi";
+    char dest[40] ="salut";
+    char *res = my_strcat(dest, src);
+
+    printf("%s\n", res);
+    return 0;
 }
