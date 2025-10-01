@@ -21,13 +21,3 @@ char *my_strcat(char *dest, char const *src)
     }
     return dest;
 }
-
-int main(void)
-{
-    char *src = "toi";
-    char dest[40] ="salut";
-    char *res = my_strcat(dest, src);
-
-    printf("%s\n", res);
-    return 0;
-}
