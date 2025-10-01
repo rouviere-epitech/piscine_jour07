@@ -8,22 +8,17 @@
 #include <stdio.h>
 #include <unistd.h>
 
-int my_strlen(char const *str)
-{
-    int i = 0;
-
-    for (i = 0; str[i] != '\0'; i++) {
-    }
-    return i;
-}
+int my_strlen(char const *str);
 
 char *my_strncat(char *dest, char const *src, int nb)
 {
     int len = my_strlen(dest);
     int j = 0;
 
+    if (nb < 0)
+        return dest;
     for (int i = my_strlen(dest); j != nb; i++) {
-        dest[i] = src[i - my_strlen(src)];
+        dest[i] = src[j];
         j++;
     }
     return dest;
