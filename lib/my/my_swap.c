@@ -14,13 +14,3 @@ void my_swap(int *a, int *b)
     *b = *a;
     *a = c;
 }
-
-int main(void)
-{
-    int a = 1 ;
-    int b = 2;
-
-    my_swap(&a, &b);
-    printf("a = %d, b = %d\n", a, b);
-    return (0);
-}

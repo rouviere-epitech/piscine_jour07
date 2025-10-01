@@ -6,7 +6,9 @@
 ** if positive or null.
 */
 #include <stdio.h>
-char *my_strcat(char *dest, char const *src)
+#include <unistd.h>
+void my_swap(int *a, int *b)
 {
     return 0;
 }
+
