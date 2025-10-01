@@ -7,7 +7,7 @@
 */
 #include <stdio.h>
 #include <unistd.h>
-int my_getnrb(char const *str)
+int my_getnbr(char const *str)
 {
     return 0;
 }
