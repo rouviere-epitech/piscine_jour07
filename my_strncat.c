@@ -17,13 +17,14 @@ int my_strlen(char const *str)
     return i;
 }
 
-char *my_strncat(char *dest, char const *src, int nb){
+char *my_strncat(char *dest, char const *src, int nb)
+{
     int len = my_strlen(dest);
     int j = 0;
+
     for (int i = my_strlen(dest); j != nb; i++) {
-        dest[i] = src[i-my_strlen(src)];
+        dest[i] = src[i - my_strlen(src)];
         j++;
     }
     return dest;
 }
-
