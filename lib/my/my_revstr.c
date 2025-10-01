@@ -6,23 +6,8 @@
 ** if positive or null.
 */
 #include <stdio.h>
-
-void my_swap(char *a, char *b)
-{
-    char c = *b;
-
-    *b = *a;
-    *a = c;
-}
-
-int my_strlen(char const *str)
-{
-    int i = 0;
-
-    for (i = 0; str[i] != '\0'; i++){
-    }
-    return i;
-}
+void my_swap(char *a, char *b);
+int my_strlen(char const *str);
 
 char *my_revstr(char *str)
 {
