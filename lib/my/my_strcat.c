@@ -7,7 +7,7 @@
 */
 #include <stdio.h>
 #include <unistd.h>
-void my_strcat(int *a, int *b)
+char *my_strcat(char *dest, char const *src)
 {
     return 0;
 }
