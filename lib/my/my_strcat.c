@@ -7,7 +7,7 @@
 */
 #include <stdio.h>
 #include <unistd.h>
-void my_swap(int *a, int *b)
+void my_strcat(int *a, int *b)
 {
     return 0;
 }
